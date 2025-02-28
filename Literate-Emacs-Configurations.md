@@ -1,4 +1,4 @@
-Org Mode allows you to express your Emacs configuration as an Org Mode file instead of an Emacs Lisp file, allowing you to turn your Emacs configuration into a [literate program](https://en.wikipedia.org/wiki/Literate_programming). You can convert Start Emacs into a literate program by following these steps (inspired by [this post by Harry Schwartz](https://harryrschwartz.com/2016/02/15/switching-to-a-literate-emacs-configuration)):
+[Org Mode](https://orgmode.org/) allows you to express your Emacs configuration as an Org Mode file instead of an Emacs Lisp file, allowing you to turn your Emacs configuration into a [literate program](https://en.wikipedia.org/wiki/Literate_programming). You can convert Start Emacs into a literate program by following these steps (inspired by [this post by Harry Schwartz](https://harryrschwartz.com/2016/02/15/switching-to-a-literate-emacs-configuration)):
 
 1. Create a new file next to your Init File, called `configuration.org`.
 
