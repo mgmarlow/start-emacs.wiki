@@ -15,7 +15,7 @@
 
 ```elisp
 ;; init.el
-(org-babel-load-file "./configuration.org")
+(org-babel-load-file (expand-file-name "configuration.org" user-emacs-directory))
 ```
 
 Your Emacs configuration is now a literate program!
